@@ -1,0 +1,4 @@
+.btn {
+  background: var(--Linear, linear-gradient(90deg, #7e90fe 0%, #9873ff 100%));
+  border: none;
+}
